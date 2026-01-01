@@ -1,0 +1,12 @@
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/bin/Debug/net8.0/BlogAnalyzer.ServiceDefaults.deps.json
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/bin/Debug/net8.0/BlogAnalyzer.ServiceDefaults.dll
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/bin/Debug/net8.0/BlogAnalyzer.ServiceDefaults.pdb
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/BlogAnalyzer.ServiceDefaults.csproj.AssemblyReference.cache
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/BlogAnalyzer.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/BlogAnalyzer.ServiceDefaults.AssemblyInfoInputs.cache
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/BlogAnalyzer.ServiceDefaults.AssemblyInfo.cs
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/BlogAnalyzer.ServiceDefaults.csproj.CoreCompileInputs.cache
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/BlogAnalyzer.ServiceDefaults.dll
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/refint/BlogAnalyzer.ServiceDefaults.dll
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/BlogAnalyzer.ServiceDefaults.pdb
+/Users/n.ra.mac/Projects/BlogAnalyzerPOC/BlogAnalyzer.ServiceDefaults/obj/Debug/net8.0/ref/BlogAnalyzer.ServiceDefaults.dll

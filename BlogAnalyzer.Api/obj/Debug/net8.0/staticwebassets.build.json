@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "oFUjuQGGSVK544YJAIyDvwDseECpUgyTgj6Dbl+HXoA=",
+  "Source": "BlogAnalyzer.Api",
+  "BasePath": "_content/BlogAnalyzer.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
