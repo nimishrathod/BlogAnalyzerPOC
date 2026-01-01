@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/BlogAnalyzer.Api.props" />
-</Project>
